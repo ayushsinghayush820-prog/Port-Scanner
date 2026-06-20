@@ -24,4 +24,10 @@ identifies real open/closed ports, not just local ones.
 3. View the scan result in terminal.
 
 ## What I learned
-This projecct helped me understood TCP connections, sockets, and how port  scanning  works as a basic reconnaissance technique used in cybersecurity (only tested my Local host) 
+This projecct helped me understood TCP connections, sockets, and how port  scanning  works as a basic reconnaissance technique used in cybersecurity (only tested my Local host and nmap.org.in)
+
+## Ethical note
+
+All scans performed either on localhost (127.0.0.1) or on 
+scanme.nmap.org — Nmap's official public server provided 
+specifically for legal scanning practice.
